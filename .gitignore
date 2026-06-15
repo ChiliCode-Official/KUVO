@@ -39,3 +39,7 @@ desktop.ini
 
 # ESLint cache
 .eslintcache
+
+public/images/
+public/videos/
+public/fonts/
